@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Basava Lingaiah B M — DevOps &amp; Cloud Engineer</title>
+<meta name="description" content="Portfolio of Basava Lingaiah B M, a DevOps Engineer specializing in CI/CD, Docker, Kubernetes, AWS, GCP and infrastructure automation.">
+<meta name="theme-color" content="#0f172a">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- ===================== Loading Screen ===================== -->
+<div id="loading-screen">
+  <div class="loader-terminal">$ deploy --target=portfolio<span class="cursor-blink"></span></div>
+</div>
+
+<!-- ===================== Ambient backgrounds ===================== -->
+<div class="bg-canvas"></div>
+<div class="bg-grid"></div>
+<canvas id="particles"></canvas>
+
+<!-- Custom cursor -->
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+
+<!-- Scroll progress -->
+<div id="scroll-progress"></div>
+
+<!-- ===================== Navbar ===================== -->
+<header class="navbar">
+  <div class="container">
+    <a href="#home" class="logo"><span class="dot"></span>basava<span class="mono" style="color:var(--slate-500)">.deploy()</span></a>
+    <nav id="nav-links" class="nav-links">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certs</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+    <button id="nav-toggle" class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<!-- ===================== HERO ===================== -->
+<section id="home" class="hero">
+  <div class="container">
+    <div class="hero-copy">
+      <div class="hero-tag"><span class="pulse"></span>Open to DevOps / Platform / SRE roles</div>
+      <h1>Basava Lingaiah B M<br><span class="accent">builds pipelines that ship.</span></h1>
+      <p class="hero-role mono">$ whoami &gt; <span id="typing-text" data-words='["DevOps Engineer", "Cloud &amp; Kubernetes Engineer", "CI/CD Automation Specialist", "AIOps Explorer"]'></span><span class="cursor">▍</span></p>
+      <p class="hero-desc">I automate software delivery and manage cloud-native deployments — from Jenkins pipelines and Dockerized services to Kubernetes clusters on AWS and GCP. Currently shipping reliable releases at HourlyRecruit TechLabs, Bengaluru.</p>
+      <div class="hero-actions">
+        <a href="assets/resume.pdf" download class="btn btn-primary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16"/></svg>
+          Download Resume
+        </a>
+        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+      </div>
+      <div class="hero-socials">
+        <a class="social-icon" href="https://github.com/Basavabm" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+        </a>
+        <a class="social-icon" href="https://linkedin.com/in/basavalingaiah-bm-a1a367240" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 10v7M7 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 13v4"/></svg>
+        </a>
+        <a class="social-icon" href="mailto:basavabm30@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="orbit-ring r1"></div>
+      <div class="orbit-ring r2"></div>
+      <div class="orbit-badge b1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Kubernetes</div>
+      <div class="orbit-badge b2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>Jenkins CI/CD</div>
+      <div class="orbit-badge b3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>AWS · GCP</div>
+      <div class="profile-frame"><img src="images/profile.jpg" alt="Portrait of Basava Lingaiah B M" loading="lazy"></div>
+    </div>
+  </div>
+
+  <!-- Signature: animated pipeline strip -->
+  <div class="container pipeline-strip reveal">
+    <div class="pipeline-track">
+      <div class="pipeline-runner"></div>
+      <div class="pipeline-node done"><div class="node-dot"></div><div class="node-label">BUILD</div><div class="node-sub">maven · docker</div></div>
+      <div class="pipeline-node done"><div class="node-dot"></div><div class="node-label">TEST</div><div class="node-sub">integration</div></div>
+      <div class="pipeline-node"><div class="node-dot"></div><div class="node-label">DEPLOY</div><div class="node-sub">kubernetes</div></div>
+      <div class="pipeline-node"><div class="node-dot"></div><div class="node-label">MONITOR</div><div class="node-sub">grafana</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section id="about">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">01 · About</div>
+      <h2>From the shop floor to the deploy pipeline.</h2>
+      <p>A quality-engineering background turned into a habit for reliable, repeatable systems — now applied to software delivery instead of manufacturing lines.</p>
+    </div>
+
+    <div class="about-grid">
+      <div class="glass-card about-card reveal">
+        <div class="about-terminal">
+          <div class="term-head"><span class="dot-tf dot-r"></span><span class="dot-tf dot-y"></span><span class="dot-tf dot-g"></span></div>
+          <p><span class="k">$</span> <span class="v">cat profile.yaml</span></p>
+          <p><span class="k">name:</span> <span class="v">Basava Lingaiah B M</span></p>
+          <p><span class="k">role:</span> <span class="v">DevOps Engineer</span></p>
+          <p><span class="k">location:</span> <span class="v">Bengaluru, India</span></p>
+          <p><span class="k">focus:</span> <span class="v">CI/CD, K8s, Cloud, AIOps</span></p>
+          <p><span class="k">status:</span> <span class="v" style="color:var(--emerald-400)">available_for_opportunities: true</span></p>
+        </div>
+        <div class="about-facts">
+          <div class="glass-card fact"><div class="fact-label">Education</div><div class="fact-value">B.E. Mechanical</div></div>
+          <div class="glass-card fact"><div class="fact-label">Native</div><div class="fact-value">Kannada</div></div>
+          <div class="glass-card fact"><div class="fact-label">Professional</div><div class="fact-value">English</div></div>
+          <div class="glass-card fact"><div class="fact-label">Interests</div><div class="fact-value">Cricket · Fitness</div></div>
+        </div>
+      </div>
+
+      <div class="about-text reveal reveal-delay-1">
+        <p>I'm a DevOps Engineer with hands-on experience automating software delivery and managing cloud-native application deployments. My day-to-day involves building Jenkins CI/CD pipelines, containerizing Spring Boot and React applications with Docker, and orchestrating them on Kubernetes — with Linux administration and Bash scripting tying it all together.</p>
+        <p>I came into DevOps from a non-IT background — over two years as a Quality Management System (QMS) Engineer in the mechanical fastener industry, where I worked with SAP MM on purchase orders, quality control, and 8D problem-solving. That discipline of process control and root-cause thinking carried directly into how I approach infrastructure reliability today.</p>
+        <p>I'm currently deepening my cloud footprint across AWS, GCP, and Azure, monitoring systems with Grafana and Prometheus, and exploring AIOps and MLOps as the next layer on top of traditional DevOps practice.</p>
+
+        <div class="stats-row">
+          <div class="glass-card stat-box"><div class="stat-num" data-count="2">0<span class="plus">+</span></div><div class="stat-label">Years in Tech Roles</div></div>
+          <div class="glass-card stat-box"><div class="stat-num" data-count="2">0<span class="plus">+</span></div><div class="stat-label">Production Projects</div></div>
+          <div class="glass-card stat-box"><div class="stat-num" data-count="10">0<span class="plus">+</span></div><div class="stat-label">Tools &amp; Platforms</div></div>
+          <div class="glass-card stat-box"><div class="stat-num" data-count="100">0<span class="plus">d</span></div><div class="stat-label">KodeKloud Challenge</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SKILLS ===================== -->
+<section id="skills">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">02 · Skills</div>
+      <h2>The stack behind every deploy.</h2>
+      <p>Tools I reach for daily to build, ship, and keep applications running.</p>
+    </div>
+
+    <div class="skills-tabs reveal">
+      <button class="skill-tab active" data-group="devops">DevOps</button>
+      <button class="skill-tab" data-group="cloud">Cloud</button>
+      <button class="skill-tab" data-group="languages">Languages</button>
+      <button class="skill-tab" data-group="backend">Backend</button>
+      <button class="skill-tab" data-group="database">Database</button>
+      <button class="skill-tab" data-group="tools">Tools</button>
+      <button class="skill-tab" data-group="soft">Soft Skills</button>
+    </div>
+
+    <div class="skills-grid reveal">
+      <div class="skill-group active" id="skill-devops">
+        <div class="glass-card skill-item"><div class="skill-item-head"><div class="skill-item-name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span>Jenkins CI/CD</div><span class="skill-pct">90%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-level="90"></div></div></div>
+        <div class="glass-card skill-item"><div class="skill-item-head"><div class="skill-item-name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M7 8V6a5 5 0 0 1 10 0v2"/></svg></span>Docker &amp; Compose</div><span class="skill-pct">92%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-level="92"></div></div></div>
+        <div class="glass-card skill-item"><div class="skill-item-head"><div class="skill-item-name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span>Kubernetes</div><span class="skill-pct">85%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-level="85"></div></div></div>
+        <div class="glass-card skill-item"><div class="skill-item-head"><div class="skill-item-name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2M7 9l5 5 5-5M12 12.8V2.5"/></svg></span>Git &amp; GitHub</div><span class="skill-pct">90%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-level="90"></div></div></div>
+        <div class="glass-card skill-item"><div class="skill-item-head"><div class="skill-item-name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18M7 15l4-6 4 3 4-7"/></svg></span>Grafana / Prometheus</div><span class="skill-pct">78%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-level="78"></div></div></div>
+        <div class="glass-card skill-item"><div class="skill-item-head"><div class="skill-item-name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg></span>Bash Shell Scripting</div><span class="skill-pct">85%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-level="85"></div></div></div>
+        <div class="glass-card skill-item"><div class="skill-item-head"><div class="skill-item-name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15h6M9 11h2"/></svg></span>Maven</div><span class="skill-pct">80%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-level="80"></div></div></div>
+        <div class="glass-card skill-item"><div class="skill-item-head"><div class="skill-item-name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a15 15 0 0 0 0 18M12 3a15 15 0 0 1 0 18M3 12h18"/></svg></span>Linux (Ubuntu) Admin</div><span class="skill-pct">86%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-level="86"></div></div></div>
+      </div>
+
+      <div class="skill-group" id="skill-cloud">
+        <div class="glass-card skill-item"><div class="skill-item-head"><div class="skill-item-name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></span>AWS (EC2, S3, IAM, VPC)</div><span class="skill-pct">78%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-level="78"></div></div></div>
+        <div class="glass-card skill-item"><div class="skill-item-head"><div class="skill-item-name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></span>Google Cloud Platform</div><span class="skill-pct">82%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-level="82"></div></div></div>
+        <div class="glass-card skill-item"><div class="skill-item-head"><div class="skill-item-name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></span>Microsoft Azure</div><span class="skill-pct">70%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-level="70"></div></div></div>
+        <div class="glass-card skill-item"><div class="skill-item-head"><div class="skill-item-name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M4 10h16M10 4v16"/></svg></span>Networking (TCP/IP, DNS)</div><span class="skill-pct">75%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-level="75"></div></div></div>
+      </div>
+
+      <div class="skill-group" id="skill-languages">
+        <div class="glass-card skill-item"><div class="skill-item-head"><div class="skill-item-name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>Java</div><span class="skill-pct">75%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-level="75"></div></div></div>
+        <div class="glass-card skill-item"><div class="skill-item-head"><div class="skill-item-name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>Python</div><span class="skill-pct">72%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-level="72"></div></div></div>
+      </div>
+
+      <div class="skill-group" id="skill-backend">
+        <div class="glass-card skill-item"><div class="skill-item-head"><div class="skill-item-name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/></svg></span>Spring Boot</div><span class="skill-pct">70%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-level="70"></div></div></div>
+        <div class="glass-card skill-item"><div class="skill-item-head"><div class="skill-item-name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v6m0 10v6M4.2 4.2l4.2 4.2m7.2 7.2 4.2 4.2M1 12h6m10 0h6M4.2 19.8l4.2-4.2m7.2-7.2 4.2-4.2"/></svg></span>React (deployment-side)</div><span class="skill-pct">62%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-level="62"></div></div></div>
+      </div>
+
+      <div class="skill-group" id="skill-database">
+        <div class="glass-card skill-item"><div class="skill-item-head"><div class="skill-item-name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></span>MySQL</div><span class="skill-pct">75%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-level="75"></div></div></div>
+      </div>
+
+      <div class="skill-group" id="skill-tools">
+        <div class="glass-card skill-item"><div class="skill-item-head"><div class="skill-item-name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>VS Code</div><span class="skill-pct">88%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-level="88"></div></div></div>
+        <div class="glass-card skill-item"><div class="skill-item-head"><div class="skill-item-name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></span>Infrastructure as Code</div><span class="skill-pct">68%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-level="68"></div></div></div>
+      </div>
+
+      <div class="skill-group" id="skill-soft">
+        <div class="glass-card skill-item"><div class="skill-item-head"><div class="skill-item-name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h8l-1 8 10-12h-8l1-8z"/></svg></span>Fast Learner</div><span class="skill-pct">95%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-level="95"></div></div></div>
+        <div class="glass-card skill-item"><div class="skill-item-head"><div class="skill-item-name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>Cross-team Coordination</div><span class="skill-pct">85%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-level="85"></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EXPERIENCE ===================== -->
+<section id="experience">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">03 · Experience</div>
+      <h2>Where the pipelines got real.</h2>
+      <p>From learning DevOps fundamentals to owning production deployments.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-dot current"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <div class="glass-card timeline-card">
+          <div class="timeline-top"><span class="timeline-role">Junior Software Engineer — DevOps Engineer</span><span class="timeline-date">Jun 2026 – Present</span></div>
+          <div class="timeline-org">HourlyRecruit TechLabs · Bengaluru, Karnataka</div>
+          <ul class="timeline-list">
+            <li>Built and maintained CI/CD pipelines using Jenkins for automated build and deployment.</li>
+            <li>Containerized Spring Boot and React applications using Docker and Docker Compose.</li>
+            <li>Deployed and managed applications on Kubernetes using Deployments, Services, ConfigMaps, and Namespaces.</li>
+            <li>Deployed applications on GCP virtual machines and monitored performance using Grafana.</li>
+            <li>Developed Bash scripts to automate deployment and operational tasks; drove DevOps for the EMS and VisitorX projects.</li>
+          </ul>
+          <div class="timeline-tags"><span class="tag">Jenkins</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">GCP</span><span class="tag">Grafana</span></div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></div>
+        <div class="glass-card timeline-card">
+          <div class="timeline-top"><span class="timeline-role">DevOps &amp; AWS Intern</span><span class="timeline-date">Nov 2025 – May 2026</span></div>
+          <div class="timeline-org">Mithun Software Solutions · Bengaluru, Karnataka</div>
+          <ul class="timeline-list">
+            <li>Learned DevOps fundamentals, Linux administration, and Git version control.</li>
+            <li>Worked with Maven for build automation and Jenkins for CI/CD pipelines.</li>
+            <li>Gained hands-on experience with Docker containerization and Kubernetes basics.</li>
+            <li>Performed AWS services configuration, including EC2, S3, IAM, and VPC.</li>
+          </ul>
+          <div class="timeline-tags"><span class="tag">AWS</span><span class="tag">Linux</span><span class="tag">Maven</span><span class="tag">Git</span></div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15h6M9 11h2"/></svg></div>
+        <div class="glass-card timeline-card">
+          <div class="timeline-top"><span class="timeline-role">QMS Engineer</span><span class="timeline-date">Jul 2025 – Oct 2025</span></div>
+          <div class="timeline-org">M &amp; M Fasteners India · Bengaluru, Karnataka</div>
+          <ul class="timeline-list">
+            <li>Worked with SAP MM to manage Purchase Orders, quality control processes, and system notifications.</li>
+            <li>Coordinated with procurement, production, QA, and customer teams to resolve quality issues and prepare 8D reports.</li>
+          </ul>
+          <div class="timeline-tags"><span class="tag">SAP MM</span><span class="tag">Quality Control</span><span class="tag">8D Reports</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROJECTS ===================== -->
+<section id="projects">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">04 · Projects</div>
+      <h2>End-to-end DevOps, not just deployment scripts.</h2>
+      <p>Pipeline design, containerization, and orchestration for real applications.</p>
+    </div>
+
+    <div class="filter-bar reveal">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="k8s">Kubernetes</button>
+      <button class="filter-btn" data-filter="cicd">CI/CD</button>
+      <button class="filter-btn" data-filter="cloud">Cloud</button>
+    </div>
+
+    <div class="projects-grid">
+      <div class="glass-card project-card reveal" data-tags="k8s cicd cloud">
+        <div class="project-banner">
+          <svg viewBox="0 0 200 140" fill="none">
+            <rect x="20" y="30" width="45" height="35" rx="6" stroke="#38bdf8" stroke-width="2.5"/>
+            <rect x="78" y="30" width="45" height="35" rx="6" stroke="#6366f1" stroke-width="2.5"/>
+            <rect x="136" y="30" width="45" height="35" rx="6" stroke="#38bdf8" stroke-width="2.5"/>
+            <path d="M65 47H78M123 47h13" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 3"/>
+            <path d="M40 65v20M100 65v20M158 65v20" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 3"/>
+            <rect x="20" y="85" width="163" height="30" rx="6" stroke="#34d399" stroke-width="2.5"/>
+            <circle cx="35" cy="100" r="3" fill="#34d399"/>
+            <circle cx="48" cy="100" r="3" fill="#38bdf8"/>
+            <circle cx="61" cy="100" r="3" fill="#6366f1"/>
+          </svg>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Employee Management System — DevOps</h3>
+          <p class="project-desc">End-to-end DevOps pipeline for a full-stack Employee Management System: automated build, test, and deployment across Jenkins, Docker, and Kubernetes.</p>
+          <div class="project-tech">
+            <span class="tag">Jenkins</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Spring Boot</span><span class="tag">React</span><span class="tag">MySQL</span><span class="tag">GCP</span>
+          </div>
+          <ul class="project-features">
+            <li>Automated Jenkins build → test → deploy workflow</li>
+            <li>Containerized frontend and backend services independently</li>
+            <li>Deployed to Kubernetes clusters with managed MySQL connectivity</li>
+          </ul>
+          <div class="project-actions">
+            <a href="https://github.com/Basavabm" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="15" height="15"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+              Code
+            </a>
+            <a href="#" class="btn btn-primary btn-sm">Live Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass-card project-card reveal reveal-delay-1" data-tags="cicd cloud">
+        <div class="project-banner">
+          <svg viewBox="0 0 200 140" fill="none">
+            <circle cx="100" cy="70" r="42" stroke="#6366f1" stroke-width="2.5"/>
+            <path d="M100 40v-14M100 100v14M70 70H56M144 70h-14M79 49l-10-10M121 91l10 10M121 49l10-10M79 91l-10 10" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="100" cy="70" r="12" stroke="#34d399" stroke-width="2.5"/>
+          </svg>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">VisitorX — Visitor Management System</h3>
+          <p class="project-desc">DevOps infrastructure for a visitor management application, with automated CI/CD and container orchestration across Linux-based deployments.</p>
+          <div class="project-tech">
+            <span class="tag">Jenkins</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Maven</span><span class="tag">Linux</span><span class="tag">MySQL</span>
+          </div>
+          <ul class="project-features">
+            <li>Automated CI/CD pipelines with Jenkins and GitHub</li>
+            <li>Containerized application components with Docker</li>
+            <li>Managed Linux deployments and MySQL integration</li>
+          </ul>
+          <div class="project-actions">
+            <a href="https://github.com/Basavabm" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="15" height="15"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+              Code
+            </a>
+            <a href="#" class="btn btn-primary btn-sm">Live Demo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EDUCATION ===================== -->
+<section id="education">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">05 · Education</div>
+      <h2>Foundation.</h2>
+    </div>
+    <div class="glass-card edu-card reveal">
+      <div class="edu-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1.1 2.7 2 6 2s6-.9 6-2v-5"/></svg></div>
+      <div>
+        <div class="edu-degree">Bachelor of Engineering — Mechanical Engineering</div>
+        <div class="edu-school">Cauvery Institute of Technology (Formerly CIT), Mandya</div>
+        <div class="edu-meta">
+          <span>2019 – 2022</span>
+          <span>·</span>
+          <span>CGPA: 7.68</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CERTIFICATIONS ===================== -->
+<section id="certifications">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">06 · Certifications</div>
+      <h2>Continuous learning, continuous delivery.</h2>
+    </div>
+    <div class="cert-grid">
+      <div class="glass-card cert-card reveal">
+        <div class="cert-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></div>
+        <div class="cert-name">AWS For Beginners</div>
+        <div class="cert-issuer">Cloud Fundamentals</div>
+      </div>
+      <div class="glass-card cert-card reveal reveal-delay-1">
+        <div class="cert-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M7 8V6a5 5 0 0 1 10 0v2"/></svg></div>
+        <div class="cert-name">Fundamentals of Docker &amp; Kubernetes</div>
+        <div class="cert-issuer">Containerization &amp; Orchestration</div>
+      </div>
+      <div class="glass-card cert-card reveal reveal-delay-2">
+        <div class="cert-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+        <div class="cert-name">DevOps Course Completion</div>
+        <div class="cert-issuer">CI/CD, Linux, Cloud Basics</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ACHIEVEMENTS ===================== -->
+<section id="achievements">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">07 · Achievements</div>
+      <h2>Milestones along the way.</h2>
+    </div>
+    <div class="achieve-grid">
+      <div class="glass-card achieve-card reveal">
+        <div class="achieve-num">100</div>
+        <div class="achieve-title">Days of KodeKloud Challenge</div>
+        <div class="achieve-desc">Ongoing — DevOps &amp; MLOps track</div>
+      </div>
+      <div class="glass-card achieve-card reveal reveal-delay-1">
+        <div class="achieve-num">2+</div>
+        <div class="achieve-title">Years in Mechanical Industry</div>
+        <div class="achieve-desc">Non-IT background at BFW before transitioning to DevOps</div>
+      </div>
+      <div class="glass-card achieve-card reveal reveal-delay-2">
+        <div class="achieve-num">3</div>
+        <div class="achieve-title">Companies, One Growth Curve</div>
+        <div class="achieve-desc">QMS Engineer → DevOps Intern → Junior DevOps Engineer</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== RESUME CTA ===================== -->
+<section id="resume">
+  <div class="container">
+    <div class="glass-card resume-cta reveal">
+      <h3>Want the full picture?</h3>
+      <p>Grab the complete resume — experience, skills, and certifications in one PDF.</p>
+      <a href="assets/resume.pdf" download class="btn btn-primary">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16"/></svg>
+        Download Resume (PDF)
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">08 · Contact</div>
+      <h2>Let's build something reliable.</h2>
+      <p>Open to DevOps, Platform SRE, and Cloud Engineering roles — reach out any time.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="glass-card contact-info-card reveal">
+        <div class="contact-row">
+          <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
+          <div><div class="contact-label">Email</div><div class="contact-value">basavabm30@gmail.com</div></div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 2 .7 3a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.2-1.3a2 2 0 0 1 2.1-.5c1 .4 2 .6 3 .7a2 2 0 0 1 1.7 2Z"/></svg></div>
+          <div><div class="contact-label">Phone</div><div class="contact-value">Available on request</div></div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><div class="contact-label">Location</div><div class="contact-value">Bengaluru, Karnataka, India</div></div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></div>
+          <div><div class="contact-label">GitHub</div><div class="contact-value">github.com/Basavabm</div></div>
+        </div>
+
+        <div class="map-placeholder">
+          <div class="pin">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            Bengaluru, Karnataka
+          </div>
+        </div>
+      </div>
+
+      <div class="glass-card contact-form-card reveal reveal-delay-1">
+        <form id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="f-name">Name</label>
+              <input type="text" id="f-name" name="name" placeholder="Your name">
+              <span class="field-error" id="f-name-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="f-email">Email</label>
+              <input type="email" id="f-email" name="email" placeholder="you@example.com">
+              <span class="field-error" id="f-email-error"></span>
+            </div>
+          </div>
+          <div class="form-group full" style="margin-bottom:16px;">
+            <label for="f-subject">Subject</label>
+            <input type="text" id="f-subject" name="subject" placeholder="What's this about?">
+          </div>
+          <div class="form-group full" style="margin-bottom:8px;">
+            <label for="f-message">Message</label>
+            <textarea id="f-message" name="message" placeholder="Tell me about the role or project..."></textarea>
+            <span class="field-error" id="f-message-error"></span>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center; margin-top:10px;">Send Message</button>
+          <div class="form-status" id="form-status"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo"><span class="dot"></span>basava<span class="mono" style="color:var(--slate-500)">.deploy()</span></a>
+        <p>DevOps Engineer automating delivery pipelines and cloud-native deployments — one reliable release at a time.</p>
+        <div class="footer-socials">
+          <a class="social-icon" href="https://github.com/Basavabm" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+          <a class="social-icon" href="https://linkedin.com/in/basavalingaiah-bm-a1a367240" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 10v7M7 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 13v4"/></svg></a>
+          <a class="social-icon" href="mailto:basavabm30@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+      </div>
+      <div class="footer-col">
+        <h4>More</h4>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+        <a href="assets/resume.pdf" download>Resume</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Basava Lingaiah B M. All rights reserved.</p>
+      <p class="footer-thanks">$ echo "Thanks for stopping by" →</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button id="back-to-top" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<!-- Toast -->
+<div id="toast">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+  <span>Message sent successfully</span>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
